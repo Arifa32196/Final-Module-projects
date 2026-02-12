@@ -1,0 +1,36 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Quiz - Quiz App</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="quiz.css" />
+  </head>
+  <body class="quiz-page">
+    <main class="quiz-shell">
+      <header class="quiz-header">
+        <div>
+          <h1 class="quiz-title">Chartered Accountancy</h1>
+          <p class="quiz-sub">Test your knowledge and track your score.</p>
+        </div>
+        <div class="quiz-pill">Question 1 of 10</div>
+      </header>
+
+      <section class="quiz-card">
+        <h2 class="quiz-question" id="quiz-question"></h2>
+        <div class="quiz-options" id="quiz-options"></div>
+        <div class="quiz-actions">
+          <span class="quiz-sub" id="quiz-hint">Choose the best answer.</span>
+          <div class="quiz-buttons">
+            <button class="quiz-btn" type="button" id="quiz-next">Next</button>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-auth.js"></script>
+<script src="app.js" defer></script>
+  </body>
+</html>
+

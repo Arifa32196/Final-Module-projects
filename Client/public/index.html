@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Backend Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous"
+        referrerpolicy="no-referrer"
+    >
+</head>
+<body>
+    <header class="site-header">
+        <nav class="nav">
+            <div class="brand">
+                <span class="brand-mark">MA</span>
+                <span class="brand-text">Muhammad Abdullah</span>
+            </div>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#experience">Experience</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/mabdullah25/" target="_blank" rel="noopener" aria-label="YouTube">
+                       <i class="fa-brands fa-linkedin"></i>
+                    </a>
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="https://github.com/M-Abdullah-91?tab=repositories" target="_blank" rel="noopener" aria-label="GitHub">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                </div>
+                <button class="theme-toggle" type="button" aria-pressed="false">
+                    <span class="theme-label">Dark mode</span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero section">
+            <div class="hero-content">
+                <p class="eyebrow">Backend Developer</p>
+                <h1>Hi, I'm Muhammad Abdullah.</h1>
+                <p class="lead">
+                    I am a dedicated software engineering student at the University of Karachi, actively seeking an internship to apply and enhance my skills. 
+                </p>
+                <div class="hero-actions">
+                    <a class="btn primary" href="#projects">View Projects</a>
+                    <a class="btn ghost" href="#contact">Let's Talk</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">5+</span>
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">30+</span>
+                        <span class="stat-label">APIs Shipped</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">99.9%</span>
+                        <span class="stat-label">Uptime Target</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-panel">
+                <div class="terminal">
+                    <div class="terminal-header">
+                        <span></span><span></span><span></span>
+                    </div>
+                    <pre><code>service api-gateway {
+  latency_p95: 72ms
+  throughput: 12.4k rps
+  region: us-east-1
+}
+
+pipeline ingest-orders {
+  source: kafka
+  transform: go
+  sink: postgres
+}</code></pre>
+                </div>
+                <div class="availability">
+                    <span class="dot"></span>
+                    Open to backend roles and contracts
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section about">
+            <div class="section-header">
+                <p class="eyebrow">About</p>
+                <h2>Building sturdy foundations for modern products.</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-card">
+                    <h3>Backend Developement</h3>
+                    <p>Design and develop scalable web applications using Django and Python, with structured database systems powered by MySQL.</p>
+                </div>
+                <div class="about-card">
+                    <h3>Problem Solving</h3>
+                    <p>Translate requirements into efficient backend logic and optimized data models built for maintainability.</p>
+                </div>
+                <div class="about-card">
+                    <h3>Learning and Growth</h3>
+                    <p>Continuously improving through hands-on projects, exploring modern development practices, and adapting to evolving technologies.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section skills">
+            <div class="section-header">
+                <p class="eyebrow">Skills</p>
+                <h2>Core technologies I work with daily.</h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-group">
+                    <h3>Languages</h3>
+                    <p>CSS, HTML, Python, Django, Databases ,MySQL</p>
+                </div>
+                <div class="skill-group">
+                    <h3>Frameworks</h3>
+                    <p>Django REST Framework</p>
+                </div>
+                <div class="skill-group">
+                    <h3>Data & Messaging</h3>
+                    <p>PostgreSQL, MySQL</p>
+                </div>
+                <div class="skill-group">
+                    <h3>Infrastructure</h3>
+                    <p>Docker, Terraform, AWS, CI/CD</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section projects">
+            <div class="section-header">
+                <p class="eyebrow">Projects</p>
+                <h2>Recent backend work.</h2>
+            </div>
+            <div class="project-grid">
+                <article class="project-card">
+                    <h3>Realtime Analytics API</h3>
+                    <p>Low-latency ingestion pipeline with Kafka and Go, serving dashboards at 12k rps.</p>
+                    <div class="tags">
+                        <span>Go</span><span>Kafka</span><span>Postgres</span>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <h3>Payments Orchestrator</h3>
+                    <p>Unified payment gateway with retries, idempotency, and multi-region failover.</p>
+                    <div class="tags">
+                        <span>Java</span><span>Spring</span><span>AWS</span>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <h3>Customer Data Platform</h3>
+                    <p>Event schema registry, data enrichment, and privacy-safe exports for analytics teams.</p>
+                    <div class="tags">
+                        <span>Python</span><span>FastAPI</span><span>Redis</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="experience" class="section experience">
+            <div class="section-header">
+                <p class="eyebrow">Experience</p>
+                <h2>Where I've delivered impact.</h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-role">Back End Developer</div>
+                    <div class="timeline-meta">At DK Digital Solutions � 2025 - Present</div>
+                    <p>Led migration to event-driven architecture and improved API latency by 38%.</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-role">Sales Man</div>
+                    <div class="timeline-meta">At Kababjees � 2022 - 2023</div>
+                    <p>Built strong relationships with customers by understanding their needs and providing tailored product recommendations..</p>
+                </div>
+                <!-- <div class="timeline-item">
+                    <div class="timeline-role">Software Engineer</div>
+                    <div class="timeline-meta">Atlas Logistics � 2018 - 2020</div>
+                    <p>Designed warehouse management APIs serving 200+ distribution partners.</p>
+                </div> -->
+            </div>
+        </section>
+
+        <section id="contact" class="section contact">
+            <div class="section-header">
+                <p class="eyebrow">Contact</p>
+                <h2>Let's build something resilient together.</h2>
+            </div>
+            <div class="contact-card">
+                <div>
+                    <h3>Get in touch</h3>
+                    <p>Email: muhammadabdullah32196@gmail.com</p>
+                    <p>Contact: 03343235377</p>
+                    <p>Location: Gulistan-e-Johar,karachi,Pakistan</p>
+                </div>
+                <form class="contact-form">
+                    <input type="text" placeholder="Your name" aria-label="Your name">
+                    <input type="email" placeholder="Your email" aria-label="Your email">
+                    <textarea rows="4" placeholder="Project details" aria-label="Project details"></textarea>
+                    <button type="button" class="btn primary">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>� 2026 Muhammad Abdullah. Backend systems, built with care.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

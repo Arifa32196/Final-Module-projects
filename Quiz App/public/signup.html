@@ -1,0 +1,48 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sign Up - Quiz App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="auth">
+   
+
+      <section class="auth-grid single-card">
+        <article class="card">
+          <h2>Sign Up</h2>
+          <p class="sub">Start your quiz journey in seconds.</p>
+          <form class="form" id="signup-form">
+            <label>
+              Full Name
+              <input type="text" name="name" placeholder="Alex Johnson" required />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" placeholder="alex@email.com" required />
+            </label>
+            <label>
+              Password
+              <input type="password" name="password" placeholder="Create a password" required />
+            </label>
+            <label class="check">
+              <input type="checkbox" required />
+              <span>I agree to the Terms and Privacy Policy</span>
+            </label>
+            <button type="submit" class="btn primary" id="signup-btn">Sign Up</button>
+          </form>
+          <p class="sub" style="margin-top: 18px;">
+            Already have an account? <a class="link" href="login.html">Log in</a>.
+          </p>
+        </article>
+      </section>
+    </main>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-auth.js"></script>
+<script src="app.js" defer></script>
+  </body>
+</html>
+
+
